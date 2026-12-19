@@ -2,6 +2,8 @@
 
 葛bot · [中文](README.md) · 0.1.0-preview.2
 
+**[Catchy Foresight · Intent prediction in proactive AI](https://abyss12666.github.io/catchy-notes/foresight/?lang=en)** Two sessions took one pass each on 24 synthetic tasks. Given only the request, the first identified 18 goals but chose the wrong format in 14 of those cases. Compare forecasts against scripted follow-ups, or try the open test set with your own agent.
+
 [I clicked “Latte” and got the recipe for tea. Why did the link check pass?](link-check/README.en.md)
 
 A menu lists ten drinks. I swapped the destinations of just two items at a time, resetting the menu between trials. That gave me **45 different ways to get it wrong**. Checking the URL list caught **0/45**. Matching each item number to its expected URL caught **45/45**. Both URLs were still there, each under the other drink’s name.
@@ -11,8 +13,6 @@ A menu lists ten drinks. I swapped the destinations of just two items at a time,
 ![Item 01 Latte and item 02 Tea point to each other’s recipes. Every URL is present, but the drinks are mismatched.](link-check/plates/11.svg)
 
 *The denominator is 45 deliberately broken menus. The experiment checks which recipe belongs to each drink, not whether a website is reachable.*
-
-**A separate web experiment: [Foresight · Can AI tell whether you want a script, a trace, a chart or an interactive demo?](https://abyss12666.github.io/catchy-notes/foresight/)** Two AI sessions each tried the same 24 fictional tasks. Given just the request, one matched the expected format 6 times. With extra context, the other matched 23. These counts measure agreement with reference answers, not user satisfaction.
 
 ## Pick a question you've run into
 

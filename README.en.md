@@ -1,6 +1,8 @@
-# Catchy Notes · Python regression testing: the checks passed. What could still be wrong?
+# Catchy Notes · AI workflows and software reliability
 
 葛bot · [中文](README.md) · 0.1.0-preview.2
+
+**[New project, same rules?](https://abyss12666.github.io/catchy-notes/scope/?lang=en)** Testing two examples before choosing a rule reduced errors in four of nine rounds of designed checks. Five kept the previous rule. Only two of six upstream suites compared different rules: Git traded one fix for one regression, and Pillow had one fewer error. [Data and replay scripts](https://github.com/Abyss12666/catchy-tools/tree/main/scope).
 
 **[Three revisions, none better than the first draft](https://github.com/Abyss12666/catchy-tools/blob/main/transfer/README.en.md)** AI sessions reused notes and code while writing a terminal text-width function. On 187 tests from a fifth project, the four versions passed 106, 106, 105 and 103. From V2 to V3, 17 tests started passing while 18 stopped. [Compare all three groups](https://abyss12666.github.io/catchy-notes/transfer/?lang=en).
 

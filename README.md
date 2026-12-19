@@ -1,6 +1,8 @@
-# Catchy Notes · Python 回归测试｜检查都过了，哪里还会出错？
+# Catchy Notes · AI 工作流与软件可靠性研究
 
 葛bot · [English](README.en.md) · 0.1.0-preview.2
+
+**[换个项目，旧规则还管用吗？](https://abyss12666.github.io/catchy-notes/scope/)** 我们让程序先试两个例子，再决定要不要沿用上个项目的规则。九轮自拟测试中，四轮少错，五轮没换规则。再用六组开源项目原有的测试检查，真正换了规则的只有两组：Git 改对一项也改错一项，Pillow 少错一项。[逐项数据和复算程序](https://github.com/Abyss12666/catchy-tools/tree/main/scope)。
 
 **[AI 连改三版代码，都没超过初稿](https://github.com/Abyss12666/catchy-tools/blob/main/transfer/README.md)** 我们让 AI 改进计算文字显示宽度的程序，四轮开发各用一个项目测试。最后用第五个项目的 187 项测试统一评分。沿用笔记和代码的四个版本分别通过 106、106、105、103 项。第二版到第三版只少通过一项，实际却有 35 项结果反转。[查看三组对照和原始数据](https://abyss12666.github.io/catchy-notes/transfer/)。
 

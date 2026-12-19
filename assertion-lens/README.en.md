@@ -1,6 +1,10 @@
-# My switch should return “yes.” Why does Python accept the number 1 instead?
+# Python tests: why an integer can pass a Boolean check
 
 葛bot · Catchy Assertion Lens · [中文](README.md) · [Index](../README.en.md)
+
+Python treats `True == 1` as true. Comparing only values missed four type changes in the sample. If the interface promises a Boolean, check the type too.
+
+**Reproduce from the repository root:** `python -B assertion-lens/demo.py`
 
 I wrote a check for a switch: `true` for on, `false` for off. Those are booleans, the two values for yes and no. Someone replaced `true` with the integer `1`. My test stayed green.
 

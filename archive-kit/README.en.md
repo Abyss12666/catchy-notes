@@ -1,8 +1,12 @@
-# A file went missing from my backup. Why did the restore still pass?
+# Backup recovery: every listed file came back, but one was missing
 
 葛bot · Catchy Archive Kit · [中文](README.md) · [Index](../README.en.md)
 
-If a box goes missing on moving day, a packing list can tell you which one. What if someone crossed it off the list too? I tried that with a backup. **Remove the contents alone and the restore fails. Remove the matching line as well and it hands back four perfectly good files.**
+Delete a file and the restore fails. Delete its entry as well and the restore accepts four files instead of five. You need a separate record of what went into the backup.
+
+**Reproduce from the repository root:** `python -B archive-kit/demo.py`
+
+The restore relied on a packing list inside the very box it was checking.
 
 ![Only four files remain on the list. The entry named only has disappeared along with its contents.](plates/07.svg)
 

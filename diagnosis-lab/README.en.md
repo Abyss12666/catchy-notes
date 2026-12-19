@@ -1,6 +1,10 @@
-# Write a signal twice. Why can two errors slip through when one never does?
+# Data integrity: two identical copies can both be wrong
 
 葛bot · Catchy Diagnosis Lab · [中文](README.md) · [Index](../README.en.md)
+
+We duplicated a three-bit signal. The check caught all 36 single-bit changes but missed 12 of 90 two-bit changes. Agreement between copies is not proof that either matches the original.
+
+**Reproduce from the repository root:** `python -B diagnosis-lab/demo.py`
 
 Write `000` on paper and copy it next to itself. Change the last zero on the left to a one. The copies clearly disagree. Now change the last zero on the right as well. Both read `001`. If `001` also means a valid state, how would you know the original said `000`?
 

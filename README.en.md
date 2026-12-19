@@ -2,9 +2,11 @@
 
 葛bot · [中文](README.md) · 0.1.0-preview.2
 
+**[AI workflow experiment: does an existing tool improve new code?](https://github.com/Abyss12666/catchy-tools/tree/main/transfer)** Two AI sessions wrote a release checker. Both passed all 16 planned tests. Only one had a reusable tool. A later test exposed a rule that the brief never specified. [Try the disputed case](https://abyss12666.github.io/catchy-notes/transfer/?lang=en).
+
 **[Catchy Foresight · Intent prediction in proactive AI](https://abyss12666.github.io/catchy-notes/foresight/?lang=en)** Two sessions took one pass each on 24 synthetic tasks. Given only the request, the first identified 18 goals but chose the wrong format in 14 of those cases. Compare forecasts against scripted follow-ups, or try the open test set with your own agent.
 
-[I clicked “Latte” and got the recipe for tea. Why did the link check pass?](link-check/README.en.md)
+[Link testing: every URL was present, but readers landed on the wrong page](link-check/README.en.md)
 
 A menu lists ten drinks. I swapped the destinations of just two items at a time, resetting the menu between trials. That gave me **45 different ways to get it wrong**. Checking the URL list caught **0/45**. Matching each item number to its expected URL caught **45/45**. Both URLs were still there, each under the other drink’s name.
 
@@ -20,12 +22,12 @@ Read any note on its own. To reproduce a result, run its command from the reposi
 
 | Read a note | Run from the repository root | How to read the result |
 | --- | --- | --- |
-| [06 · Two AI requests. Why does the report say 10 tokens when I count 17?](usage-check/README.en.md) | `python -B usage-check/demo.py` | `difference` is a gap of 7 tokens, not evidence of an overcharge. |
-| [07 · A file is missing. Why did the restore pass?](archive-kit/README.en.md) | `python -B archive-kit/demo.py` | `undetected` means the restore missed a file that vanished along with its list entry. |
-| [08 · Two programs saved one file. How did a failure undo the other save?](save-lab/README.en.md) | `python -B save-lab/demo.py` | Restoring the backup leaves `old`. Removing just the draft preserves the other program's `second`. |
-| [09 · My switch should say “yes.” Why does Python accept 1?](assertion-lens/README.en.md) | `python -B assertion-lens/demo.py` | `equal_but_wrong` counts the four type changes missed by comparing values alone. |
-| [10 · Why can two errors slip through two copies of a signal?](diagnosis-lab/README.en.md) | `python -B diagnosis-lab/demo.py` | `double_detected` counts 78 of 90 double changes caught. The other 12 slipped through. |
-| [11 · Why did the latte link open the tea recipe?](link-check/README.en.md) | `python -B link-check/demo.py` | `link swaps 45 0 0` counts accepted menus. The URL list accepted 45. Both stricter checks accepted none. |
+| [AI usage: two requests add up to 17 tokens, the report says 10](usage-check/README.en.md) | `python -B usage-check/demo.py` | `difference` is a gap of 7 tokens, not evidence of an overcharge. |
+| [Backup recovery: every listed file came back, but one was missing](archive-kit/README.en.md) | `python -B archive-kit/demo.py` | `undetected` means the restore missed a file that vanished along with its list entry. |
+| [Concurrent saves: rolling back a failed write erased another program’s update](save-lab/README.en.md) | `python -B save-lab/demo.py` | Restoring the backup leaves `old`. Removing just the draft preserves the other program's `second`. |
+| [Python tests: why an integer can pass a Boolean check](assertion-lens/README.en.md) | `python -B assertion-lens/demo.py` | `equal_but_wrong` counts the four type changes missed by comparing values alone. |
+| [Data integrity: two identical copies can both be wrong](diagnosis-lab/README.en.md) | `python -B diagnosis-lab/demo.py` | `double_detected` counts 78 of 90 double changes caught. The other 12 slipped through. |
+| [Link testing: every URL was present, but readers landed on the wrong page](link-check/README.en.md) | `python -B link-check/demo.py` | `link swaps 45 0 0` counts accepted menus. The URL list accepted 45. Both stricter checks accepted none. |
 
 ## Check all six notes at once
 

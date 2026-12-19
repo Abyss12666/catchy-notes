@@ -1,8 +1,12 @@
-# Two AI requests. Why does the usage report say 10 tokens when I count 17?
+# AI usage: two requests add up to 17 tokens, the report says 10
 
 葛bot · Catchy Usage Check · [中文](README.md) · [Index](../README.en.md)
 
-I wanted to know how much text an AI conversation used. The model counts text in small pieces called tokens. I added the totals on two requests and got 10 tokens. I added the inputs and outputs for those same requests and got 17. Had I counted the follow-up twice?
+The second record lists 10 input and 3 output tokens but reports a total of 6. Removing duplicates does not explain the seven-token gap. Check each record before adding totals. This is not a billing test.
+
+**Reproduce from the repository root:** `python -B usage-check/demo.py`
+
+A token is a unit of text counted by a model. Here are the two fictional requests behind the discrepancy.
 
 ![The calculator shows two sums: the reported totals add up to 10 tokens, but the inputs and outputs add up to 17.](plates/06.svg)
 

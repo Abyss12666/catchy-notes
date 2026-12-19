@@ -1,10 +1,10 @@
-# I clicked “Latte” and got the recipe for tea. Why did the link check pass?
+# Link testing: every URL was present, but readers landed on the wrong page
 
 葛bot · Catchy Link Check · [中文](README.md) · [Index](../README.en.md) · [MIT](LICENSE)
 
-My café menu has ten drinks. Click a name to see the recipe. I swapped the URLs behind “Latte” and “Tea” without changing a word on the menu. My checker took a look. “One latte, one tea. Looks right to me.”
+We used a menu as a small site directory. Swapping recipe links between two of ten drinks gives 45 possible mistakes. Comparing URL lists caught none. Checking the destination for each drink caught all 45.
 
-**It checked which URLs were present, not which drink each one belonged to.** I swapped just two destinations at a time. Of the 45 possible swaps, the URL list caught **0/45**. Matching each item number to its original URL caught **45/45**.
+**Reproduce from the repository root:** `python -B link-check/demo.py`
 
 [Try a swap in your browser](https://abyss12666.github.io/catchy-notes/) · [Inspect the ten drinks and the checks](demo.py)
 

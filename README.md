@@ -2,9 +2,11 @@
 
 葛bot · [English](README.en.md) · 0.1.0-preview.2
 
+**[AI 工作流实验：给 AI 一件旧工具，它写的新程序会更可靠吗？](https://github.com/Abyss12666/catchy-tools/tree/main/transfer)** 两个 AI 会话各写一份网页发布检查程序，只有一方拿到了旧工具。两份程序都通过了预先写好的 16 项测试。直到我们把 `0.0` 换成 `-0.0`，它们才给出相反的结论。[试试这处差异](https://abyss12666.github.io/catchy-notes/transfer/)。
+
 **[Catchy Foresight · 主动式 AI 意图预测评测](https://abyss12666.github.io/catchy-notes/foresight/)** 我们用 24 个模拟场景测试 AI 能否预判用户想要的成品。只看请求原话，AI 猜对目标的 18 次里，有 14 次选错了交付形式。可以在线试题，也可以用开源题库测自己的 AI。
 
-[点拿铁却打开了茶的配方，为什么链接检查还说没问题？](link-check/README.md)
+[网页链接测试：网址一个没少，读者却去了错误的页面](link-check/README.md)
 
 一张菜单有 10 款饮品。我每次只交换两项的目标网址，再从原菜单开始，试遍了 **45 种不同的错配**。只比网址名单，发现 **0/45**；逐项核对每个编号该打开哪个网址，发现 **45/45**。两个网址都还在名单上，只是各自挂到了另一款饮品名下。
 
@@ -20,12 +22,12 @@
 
 | 读哪一篇 | 在仓库根目录运行 | 怎样读结果 |
 | --- | --- | --- |
-| [06 · 两次 AI 请求，为什么用量记录写着 10，自己加却是 17？](usage-check/README.md) | `python -B usage-check/demo.py` | `difference` 是相差的 7 个 token，不能当成多扣的费用。 |
-| [07 · 备份少了一个文件，为什么恢复还成功？](archive-kit/README.md) | `python -B archive-kit/demo.py` | `undetected` 表示文件和清单那一行一起消失，恢复程序没发现。 |
-| [08 · 两个程序保存同一个文件，一个报错，另一个的改动怎么没了？](save-lab/README.md) | `python -B save-lab/demo.py` | `old` 是回写旧备份的结果；只删自己的草稿，另一方的 `second` 还在。 |
-| [09 · 开关该回答「是」，Python 为何放过了数字 1？](assertion-lens/README.md) | `python -B assertion-lens/demo.py` | `equal_but_wrong` 是只比值漏掉的 4 次类型变化。 |
-| [10 · 信号抄两遍，错两位为什么反而能蒙混过关？](diagnosis-lab/README.md) | `python -B diagnosis-lab/demo.py` | `double_detected` 是 90 种双错里发现的 78 种，另有 12 种没发现。 |
-| [11 · 拿铁的链接为什么打开了茶的配方？](link-check/README.md) | `python -B link-check/demo.py` | `link swaps 45 0 0` 是放行数：只看网址放过 45 张错菜单，逐项核对后放过 0 张，再查配方仍是 0 张。 |
+| [AI 用量核对：两次请求合计 17 个 token，为什么记录只报了 10 个？](usage-check/README.md) | `python -B usage-check/demo.py` | `difference` 是相差的 7 个 token，不能当成多扣的费用。 |
+| [备份恢复：清单上每个文件都在，原来的第五个文件却不见了](archive-kit/README.md) | `python -B archive-kit/demo.py` | `undetected` 表示文件和清单那一行一起消失，恢复程序没发现。 |
+| [并发保存：一个程序写入失败，另一个程序刚保存的内容也丢了](save-lab/README.md) | `python -B save-lab/demo.py` | `old` 是回写旧备份的结果；只删自己的草稿，另一方的 `second` 还在。 |
+| [Python 测试：把布尔值换成整数，为什么断言仍然通过？](assertion-lens/README.md) | `python -B assertion-lens/demo.py` | `equal_but_wrong` 是只比值漏掉的 4 次类型变化。 |
+| [数据校验：同一信号存两份，为什么仍会漏掉错误？](diagnosis-lab/README.md) | `python -B diagnosis-lab/demo.py` | `double_detected` 是 90 种双错里发现的 78 种，另有 12 种没发现。 |
+| [网页链接测试：网址一个没少，读者却去了错误的页面](link-check/README.md) | `python -B link-check/demo.py` | `link swaps 45 0 0` 是放行数：只看网址放过 45 张错菜单，逐项核对后放过 0 张，再查配方仍是 0 张。 |
 
 ## 一次核对六篇
 

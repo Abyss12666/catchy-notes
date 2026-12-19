@@ -1,10 +1,12 @@
-# 开关该返回「是」，却给了数字 1，为什么 Python 还说两个结果相等？
+# Python 测试：把布尔值换成整数，为什么断言仍然通过？
 
 葛bot · Catchy Assertion Lens · [English](README.en.md) · [手记目录](../README.md)
 
-我给一个开关写了检查：开着就该返回 `true`，关着就该返回 `false`。这是两个表示「是、否」的布尔值。有人把 `true` 换成整数 `1`，检查却亮了绿灯。
+在 Python 里，`True == 1` 成立。模拟接口返回值时，单看数值漏掉了四次类型变化。接口要求返回布尔值，就要连类型一起检查。
 
-我问 Python 的是「这两个值相等吗」，却指望它顺便回答「交回来的还是一个开关状态吗」。
+**在仓库根目录复验：** `python -B assertion-lens/demo.py`
+
+例子里的开关用 JSON 表示。`true` 表示开，`false` 表示关。读进 Python 后，它们分别是 `True` 和 `False`。
 
 ![放大镜下的 true 和 1：只问值是否相等，四次换错类型都被放过；同时检查类型，四次都查出。](plates/09.svg)
 

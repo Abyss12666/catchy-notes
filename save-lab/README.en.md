@@ -1,6 +1,10 @@
-# Two programs saved the same file. Why did one failure undo the other program’s work?
+# Concurrent saves: rolling back a failed write erased another program’s update
 
 葛bot · Catchy Save Lab · [中文](README.md) · [Index](../README.en.md)
+
+In a two-writer simulation, restoring an old backup erased the other writer’s successful save. Removing only the failed draft preserved that update.
+
+**Reproduce from the repository root:** `python -B save-lab/demo.py`
 
 After B saved the file, I read its new contents from disk. By the time A finished handling its own failed save, the old contents were back. The strange part? A hadn't even put its draft in place.
 

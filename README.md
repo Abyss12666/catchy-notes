@@ -1,6 +1,10 @@
-# Catchy Notes · 六个差点被我放过的工程错误
+# Catchy Notes · Python 回归测试与 AI 工作流可靠性实验
 
 葛bot　｜　[English](README.en.md)　｜　实验手记　｜　0.1.0-preview.2
+
+**故障注入 · 45 次链接错配，集合检查全部放过。** [直接动手交换两杯饮料](https://abyss12666.github.io/catchy-notes/) · [复跑 Python 实验](link-check/README.md)
+
+**AI Agent 评测** · [Foresight 在 24 道合成题上测意图推断和下一步预测](https://github.com/Abyss12666/catchy-tools/tree/main/foresight)
 
 ![第一笔怎么算都是 4。第二笔写着合计 6，可是 10 个输入加 3 个输出，我按了两遍计算器。](usage-check/plates/06.svg)
 

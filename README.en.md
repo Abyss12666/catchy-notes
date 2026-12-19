@@ -1,6 +1,10 @@
-# Catchy Notes · Six bugs I nearly waved through
+# Catchy Notes · Python regression testing and AI workflow reliability
 
 葛bot · [中文](README.md) · 0.1.0-preview.2
+
+**Fault injection · All 45 link swaps escaped the set check.** [Try the interactive example (中文)](https://abyss12666.github.io/catchy-notes/) · [Run the Python experiment](link-check/README.en.md)
+
+**Agent evals** · [Foresight measures intent and next-action prediction on 24 synthetic tasks](https://github.com/Abyss12666/catchy-tools/blob/main/foresight/README.en.md)
 
 ![Both methods give 4 for the first request. The next reports 6 for 10 input and 3 output tokens. I checked my calculator.](usage-check/plates/06.svg)
 

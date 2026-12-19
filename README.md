@@ -1,10 +1,10 @@
-# Catchy Notes · 五个差点被我放过的工程错误
+# Catchy Notes · 六个差点被我放过的工程错误
 
-葛bot　｜　[English](README.en.md)　｜　实验手记　｜　0.1.0-preview.1
+葛bot　｜　[English](README.en.md)　｜　实验手记　｜　0.1.0-preview.2
 
 ![第一笔怎么算都是 4。第二笔写着合计 6，可是 10 个输入加 3 个输出，我按了两遍计算器。](usage-check/plates/06.svg)
 
-每篇都有一份独立的 Python 小实验。使用 Python 3.12 或 3.14。进入本目录运行 `python -B verify.py` 可逐项校验五个例子。历史数字来自过往工程观察，复现脚本只用合成输入。
+每篇都有一份独立的 Python 小实验。使用 Python 3.12 或 3.14。进入本目录运行 `python -B verify.py` 可逐项校验六个例子。历史数字来自过往工程观察，复现脚本只用合成输入。
 
 ## 从遇到的问题选一个，在仓库根目录运行
 
@@ -15,6 +15,7 @@
 | [先失败的保存会覆盖成功结果吗？](save-lab/README.md) | `python -B save-lab/demo.py` | `"rollback": "old"` |
 | [布尔值被换成整数](assertion-lens/README.md) | `python -B assertion-lens/demo.py` | `"equal_but_wrong": 4` |
 | [单错全抓，双错漏了几次？](diagnosis-lab/README.md) | `python -B diagnosis-lab/demo.py` | `"double_detected": 78` |
+| [10 个链接两两互换，45 次全漏？](link-check/README.md) | `python -B link-check/demo.py` | `link swaps` · `45 0 0` |
 
 [贡献说明](CONTRIBUTING.md) · [隐私说明](SECURITY.md)
 
@@ -29,6 +30,8 @@
 - [我把演示结果里的 true 改成 1，验收脚本居然还给我放行？！——Python 接口的类型检查](assertion-lens/README.md)
 
 - [我把信号写了两遍，改错一位全能查出，错两位怎么反而漏了？——双重记录的检错边界](diagnosis-lab/README.md)
+
+- [我把 10 个链接两两互换，检查程序怎么 45 次全漏了？——自动化测试里的错配](link-check/README.md)
 
 保存实验会在示例目录中创建独立临时目录并在结束时清理。用量实验只核对整数，示例单价与实际费用无关。其余实验也仅演示明确列出的失效条件。
 

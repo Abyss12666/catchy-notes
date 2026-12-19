@@ -2,7 +2,23 @@
 
 葛bot · [中文](README.md) · 0.1.0-preview.1
 
+![Both methods give 4 for the first request. The next reports 6 for 10 input and 3 output tokens. I checked my calculator.](usage-check/plates/06.svg)
+
 Five standalone research examples with synthetic inputs. The backstories report historical observations. The programs reproduce the small examples. Use Python 3.12 or 3.14 with the standard library.
+
+## Pick a problem · run from the repository root
+
+| Question | Command | Look for |
+| --- | --- | --- |
+| [Two requests, two totals](usage-check/README.en.md) | `python -B usage-check/demo.py` | `"components": 17` |
+| [The backup and inventory both lost a file](archive-kit/README.en.md) | `python -B archive-kit/demo.py` | `undetected` |
+| [Can a failed save undo a successful one?](save-lab/README.en.md) | `python -B save-lab/demo.py` | `"rollback": "old"` |
+| [A boolean becomes an integer](assertion-lens/README.en.md) | `python -B assertion-lens/demo.py` | `"equal_but_wrong": 4` |
+| [All single errors caught. How many doubles escaped?](diagnosis-lab/README.en.md) | `python -B diagnosis-lab/demo.py` | `"double_detected": 78` |
+
+[Contributing](CONTRIBUTING.md) · [Privacy](SECURITY.md)
+
+## Read the full experiments
 
 - [I added up two AI requests twice. How did I get both 10 and 17? — Token accounting](usage-check/README.en.md)
 

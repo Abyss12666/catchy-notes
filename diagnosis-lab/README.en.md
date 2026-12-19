@@ -2,6 +2,16 @@
 
 葛bot · Catchy Diagnosis Lab · [中文](README.md) · [Index](../README.en.md)
 
+![I wrote every signal twice and caught all 36 single flips. Some pairs of flips still landed on valid signals.](plates/10.svg)
+
+**Run from the repository root** · Python 3.12 / 3.14
+
+```sh
+python -B diagnosis-lab/demo.py
+```
+
+Look for `"double_detected": 78`.
+
 **All 36 single flips were detected. Then 12 of 90 double flips passed as valid states.** I had expected the second mistake to make the first one easier to see.
 
 Start with six legal words, `000`, `001`, `010`, `011`, `100`, `111`. Write each twice. A flip changes `000000` to `001000`. A second flip changes it to `001001`, another perfectly legal word.

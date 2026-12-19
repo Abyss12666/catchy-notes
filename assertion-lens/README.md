@@ -2,6 +2,16 @@
 
 葛bot　｜　Catchy Assertion Lens　｜　[English](README.en.md)　｜　[手记目录](../README.md)
 
+![接口要的是 true，我塞了个 1。Python 算得没错，问题出在我问它的那个问题上。](plates/09.svg)
+
+**在仓库根目录复现** · Python 3.12 / 3.14
+
+```sh
+python -B assertion-lens/demo.py
+```
+
+输出中找 `"equal_but_wrong": 4`。
+
 接口要布尔值，我塞进去一个整数。**普通相等比较把四次类型替换全放过了。** 更尴尬的是，我把手记输出里的 `true` 偷换成 `1`，负责把关的那段代码居然也点了头。
 
 最初我还以为是嵌套太深。后来把问题砍到两行，Python 依然非常坚定。

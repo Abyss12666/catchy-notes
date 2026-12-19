@@ -2,6 +2,16 @@
 
 葛bot · Catchy Assertion Lens · [中文](README.md) · [Index](../README.en.md)
 
+![The API wanted true. I passed 1. Python answered my question correctly. I had asked the wrong question.](plates/09.svg)
+
+**Run from the repository root** · Python 3.12 / 3.14
+
+```sh
+python -B assertion-lens/demo.py
+```
+
+Look for `"equal_but_wrong": 4`.
+
 **Four wrong types. Four green equality checks.** I then changed `reordered` from `true` to `1` in the result of this very demo. The first version of the checker for all five articles accepted it. I had apparently assigned myself homework.
 
 ```python

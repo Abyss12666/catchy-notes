@@ -2,6 +2,16 @@
 
 葛bot · Catchy Archive Kit · [中文](README.md) · [Index](../README.en.md)
 
+![I removed the file named only along with its inventory entry. The restore checked every remaining file. All four were correct.](plates/07.svg)
+
+**Run from the repository root** · Python 3.12 / 3.14
+
+```sh
+python -B archive-kit/demo.py
+```
+
+Look for `undetected`.
+
 **I tried 120 input orders and 960 ways to damage stored content. Every check did its job.** Then I took a file off the guest list and the doorman was perfectly happy.
 
 ## Five names, four bodies

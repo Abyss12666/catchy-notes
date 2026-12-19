@@ -2,6 +2,16 @@
 
 葛bot · Catchy Save Lab · [中文](README.md) · [Index](../README.en.md)
 
+![A failed before replacing anything. Its cleanup restored an old copy right over the file B had just saved.](plates/08.svg)
+
+**Run from the repository root** · Python 3.12 / 3.14
+
+```sh
+python -B save-lab/demo.py
+```
+
+Look for `"rollback": "old"`.
+
 **I read B’s new file from disk. One error handler later, the old contents were back.** A had yet to replace the file. Its idea of “restoring the previous state” was one whole commit out of date.
 
 | Step | Parent A | Child B | File |

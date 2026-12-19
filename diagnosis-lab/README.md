@@ -2,6 +2,16 @@
 
 葛bot　｜　Catchy Diagnosis Lab　｜　[English](README.en.md)　｜　[手记目录](../README.md)
 
+![把每条信号写两遍，36 种单错都能查出。偏偏两份一起改错时，有些结果看起来完全合法。](plates/10.svg)
+
+**在仓库根目录复现** · Python 3.12 / 3.14
+
+```sh
+python -B diagnosis-lab/demo.py
+```
+
+输出中找 `"double_detected": 78`。
+
 **36 种单比特错误，全抓住了。** 难道说，再多翻错一位，左右两份记录的破绽还会更明显？我试完 90 种组合，发现其中 12 种居然又变成了合法状态。
 
 ## 先看六位数字

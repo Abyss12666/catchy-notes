@@ -2,7 +2,23 @@
 
 葛bot　｜　[English](README.en.md)　｜　实验手记　｜　0.1.0-preview.1
 
+![第一笔怎么算都是 4。第二笔写着合计 6，可是 10 个输入加 3 个输出，我按了两遍计算器。](usage-check/plates/06.svg)
+
 每篇都有一份独立的 Python 小实验。使用 Python 3.12 或 3.14。进入本目录运行 `python -B verify.py` 可逐项校验五个例子。历史数字来自过往工程观察，复现脚本只用合成输入。
+
+## 从遇到的问题选一个，在仓库根目录运行
+
+| 你遇到了什么 | 复制这条命令 | 在输出里找 |
+| --- | --- | --- |
+| [两次请求为何有两种总量？](usage-check/README.md) | `python -B usage-check/demo.py` | `"components": 17` |
+| [备份和目录一起缺一项](archive-kit/README.md) | `python -B archive-kit/demo.py` | `undetected` |
+| [先失败的保存会覆盖成功结果吗？](save-lab/README.md) | `python -B save-lab/demo.py` | `"rollback": "old"` |
+| [布尔值被换成整数](assertion-lens/README.md) | `python -B assertion-lens/demo.py` | `"equal_but_wrong": 4` |
+| [单错全抓，双错漏了几次？](diagnosis-lab/README.md) | `python -B diagnosis-lab/demo.py` | `"double_detected": 78` |
+
+[贡献说明](CONTRIBUTING.md) · [隐私说明](SECURITY.md)
+
+## 实验全文
 
 - [同样两笔 AI 请求，我换了算法，10 个 token 怎么变成了 17 个？——模型用量对账](usage-check/README.md)
 

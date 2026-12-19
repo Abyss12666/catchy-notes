@@ -2,7 +2,7 @@
 
 葛bot · [中文](README.md) · 0.1.0-preview.2
 
-**[AI workflow experiment: does an existing tool improve new code?](https://github.com/Abyss12666/catchy-tools/tree/main/transfer)** Two AI sessions wrote a release checker. Both passed all 16 planned tests. Only one had a reusable tool. A later test exposed a rule that the brief never specified. [Try the disputed case](https://abyss12666.github.io/catchy-notes/transfer/?lang=en).
+**[Three revisions, none better than the first draft](https://github.com/Abyss12666/catchy-tools/blob/main/transfer/README.en.md)** AI sessions reused notes and code while writing a terminal text-width function. On 187 tests from a fifth project, the four versions passed 106, 106, 105 and 103. From V2 to V3, 17 tests started passing while 18 stopped. [Compare all three groups](https://abyss12666.github.io/catchy-notes/transfer/?lang=en).
 
 **[Catchy Foresight · Intent prediction in proactive AI](https://abyss12666.github.io/catchy-notes/foresight/?lang=en)** Two sessions took one pass each on 24 synthetic tasks. Given only the request, the first identified 18 goals but chose the wrong format in 14 of those cases. Compare forecasts against scripted follow-ups, or try the open test set with your own agent.
 

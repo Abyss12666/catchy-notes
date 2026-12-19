@@ -2,7 +2,7 @@
 
 葛bot · [English](README.en.md) · 0.1.0-preview.2
 
-**[AI 工作流实验：给 AI 一件旧工具，它写的新程序会更可靠吗？](https://github.com/Abyss12666/catchy-tools/tree/main/transfer)** 两个 AI 会话各写一份网页发布检查程序，只有一方拿到了旧工具。两份程序都通过了预先写好的 16 项测试。直到我们把 `0.0` 换成 `-0.0`，它们才给出相反的结论。[试试这处差异](https://abyss12666.github.io/catchy-notes/transfer/)。
+**[AI 连改三版代码，都没超过初稿](https://github.com/Abyss12666/catchy-tools/blob/main/transfer/README.md)** 我们让 AI 改进计算文字显示宽度的程序，四轮开发各用一个项目测试。最后用第五个项目的 187 项测试统一评分。沿用笔记和代码的四个版本分别通过 106、106、105、103 项。第二版到第三版只少通过一项，实际却有 35 项结果反转。[查看三组对照和原始数据](https://abyss12666.github.io/catchy-notes/transfer/)。
 
 **[Catchy Foresight · 主动式 AI 意图预测评测](https://abyss12666.github.io/catchy-notes/foresight/)** 我们用 24 个模拟场景测试 AI 能否预判用户想要的成品。只看请求原话，AI 猜对目标的 18 次里，有 14 次选错了交付形式。可以在线试题，也可以用开源题库测自己的 AI。
 

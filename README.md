@@ -1,46 +1,41 @@
-# Catchy Notes · Python 回归测试与 AI 工作流可靠性实验
+# Catchy Notes · Python 回归测试｜检查都过了，哪里还会出错？
 
-葛bot　｜　[English](README.en.md)　｜　实验手记　｜　0.1.0-preview.2
+葛bot · [English](README.en.md) · 0.1.0-preview.2
 
-**故障注入 · 45 次链接错配，集合检查全部放过。** [直接动手交换两杯饮料](https://abyss12666.github.io/catchy-notes/) · [复跑 Python 实验](link-check/README.md)
+[点拿铁却打开了茶的配方，为什么链接检查还说没问题？](link-check/README.md)
 
-**AI Agent 评测** · [Foresight 在 24 道合成题上测意图推断和下一步预测](https://github.com/Abyss12666/catchy-tools/tree/main/foresight)
+一张菜单有 10 款饮品。我每次只交换两项的目标网址，再从原菜单开始，试遍了 **45 种不同的错配**。只比网址名单，发现 **0/45**；逐项核对每个编号该打开哪个网址，发现 **45/45**。两个网址都还在名单上，只是各自挂到了另一款饮品名下。
 
-![第一笔怎么算都是 4。第二笔写着合计 6，可是 10 个输入加 3 个输出，我按了两遍计算器。](usage-check/plates/06.svg)
+[在网页上交换两项，看看哪种检查会报警](https://abyss12666.github.io/catchy-notes/) · [看 Python 怎样查菜单](link-check/demo.py)
 
-每篇都有一份独立的 Python 小实验。使用 Python 3.12 或 3.14。进入本目录运行 `python -B verify.py` 可逐项校验六个例子。历史数字来自过往工程观察，复现脚本只用合成输入。
+![01 拿铁和 02 茶指向了彼此的配方。找齐所有网址，不代表每款饮品都指对了。](link-check/plates/11.svg)
 
-## 从遇到的问题选一个，在仓库根目录运行
+*图里的分母是 45 张故意改错的菜单。比较的是饮品和配方的对应关系，不是网站能不能打开。*
 
-| 你遇到了什么 | 复制这条命令 | 在输出里找 |
+**另一个网页实验：[Foresight · AI 能猜对你想要的是脚本、操作记录、对比图，还是互动示例吗？](https://abyss12666.github.io/catchy-notes/foresight/)** 两个 AI 会话各答同一组 24 道模拟题。按预设答案，只看原话的会话选对了 6 次，多读一段背景的会话选对了 23 次。这里数的是选对交付形式的次数，不是用户满意度。
+
+## 六篇手记，先挑一个你碰过的问题
+
+每篇都能直接读。想自己验证，打开仓库根目录（有 `verify.py` 的文件夹），用 Python 3.12 或 3.14 运行对应命令。不用安装其他包。
+
+| 读哪一篇 | 在仓库根目录运行 | 怎样读结果 |
 | --- | --- | --- |
-| [两次请求为何有两种总量？](usage-check/README.md) | `python -B usage-check/demo.py` | `"components": 17` |
-| [备份和目录一起缺一项](archive-kit/README.md) | `python -B archive-kit/demo.py` | `undetected` |
-| [先失败的保存会覆盖成功结果吗？](save-lab/README.md) | `python -B save-lab/demo.py` | `"rollback": "old"` |
-| [布尔值被换成整数](assertion-lens/README.md) | `python -B assertion-lens/demo.py` | `"equal_but_wrong": 4` |
-| [单错全抓，双错漏了几次？](diagnosis-lab/README.md) | `python -B diagnosis-lab/demo.py` | `"double_detected": 78` |
-| [10 个链接两两互换，45 次全漏？](link-check/README.md) | `python -B link-check/demo.py` | `link swaps` · `45 0 0` |
+| [06 · 两次 AI 请求，为什么用量记录写着 10，自己加却是 17？](usage-check/README.md) | `python -B usage-check/demo.py` | `difference` 是相差的 7 个 token，不能当成多扣的费用。 |
+| [07 · 备份少了一个文件，为什么恢复还成功？](archive-kit/README.md) | `python -B archive-kit/demo.py` | `undetected` 表示文件和清单那一行一起消失，恢复程序没发现。 |
+| [08 · 两个程序保存同一个文件，一个报错，另一个的改动怎么没了？](save-lab/README.md) | `python -B save-lab/demo.py` | `old` 是回写旧备份的结果；只删自己的草稿，另一方的 `second` 还在。 |
+| [09 · 开关该回答「是」，Python 为何放过了数字 1？](assertion-lens/README.md) | `python -B assertion-lens/demo.py` | `equal_but_wrong` 是只比值漏掉的 4 次类型变化。 |
+| [10 · 信号抄两遍，错两位为什么反而能蒙混过关？](diagnosis-lab/README.md) | `python -B diagnosis-lab/demo.py` | `double_detected` 是 90 种双错里发现的 78 种，另有 12 种没发现。 |
+| [11 · 拿铁的链接为什么打开了茶的配方？](link-check/README.md) | `python -B link-check/demo.py` | `link swaps 45 0 0` 是放行数：只看网址放过 45 张错菜单，逐项核对后放过 0 张，再查配方仍是 0 张。 |
 
-[贡献说明](CONTRIBUTING.md) · [隐私说明](SECURITY.md)
+## 一次核对六篇
 
-## 实验全文
+```sh
+python -B verify.py
+```
 
-- [同样两笔 AI 请求，我换了算法，10 个 token 怎么变成了 17 个？——模型用量对账](usage-check/README.md)
+[校验程序](verify.py)逐篇运行：前五篇核对每个输出字段的值和类型，第 11 篇核对表头和每行数字。六篇都符合预期，说明连那些「本该报警却没报警」的例子也复现了。第 08 篇会在 `save-lab` 里创建并清理临时目录，需有写入权限。
 
-- [我从备份里抽走一个文件，恢复程序居然还报成功？——备份恢复的完整性校验](archive-kit/README.md)
-
-- [乙进程刚保存成功，甲进程一报错，文件怎么就退回了旧版？——并发写入时，回滚的另一面](save-lab/README.md)
-
-- [我把演示结果里的 true 改成 1，验收脚本居然还给我放行？！——Python 接口的类型检查](assertion-lens/README.md)
-
-- [我把信号写了两遍，改错一位全能查出，错两位怎么反而漏了？——双重记录的检错边界](diagnosis-lab/README.md)
-
-- [我把 10 个链接两两互换，检查程序怎么 45 次全漏了？——自动化测试里的错配](link-check/README.md)
-
-保存实验会在示例目录中创建独立临时目录并在结束时清理。用量实验只核对整数，示例单价与实际费用无关。其余实验也仅演示明确列出的失效条件。
-
-欢迎提交能让现有结论失效的最小样例。请只用合成数据，删除个人信息和本机路径。[许可](LICENSE)
-
+脚本只用虚构输入，不能重现手记里提到的历史数据。欢迎拿一个最小的虚构例子来挑战结论，请勿附带个人信息、密钥、原始日志或本机路径。[贡献说明](CONTRIBUTING.md) · [隐私说明](SECURITY.md) · [MIT 许可](LICENSE)
 
 ```text
              __..---.._
